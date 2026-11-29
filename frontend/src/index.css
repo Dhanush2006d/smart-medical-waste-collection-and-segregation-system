@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #0F0F0F;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom Leaflet dark theme integration */
+.leaflet-container {
+  background: #0F0F0F;
+  border-radius: 1rem;
+  font-family: 'Inter', sans-serif;
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
